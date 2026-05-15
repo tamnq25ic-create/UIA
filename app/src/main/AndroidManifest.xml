@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.UIADorms"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".activity.DienNuocActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activity.HopDongActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activity.BaoSuCoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activity.ChatActivity"
+            android:windowSoftInputMode="adjustResize"
+            android:exported="false" />
+
+        <activity
+            android:name=".activity.ProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activity.HoaDonActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activity.ThongBaoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activity.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activity.MainActivity" android:exported="false" />
+        <activity android:name=".activity.AdminActivity" android:exported="false" />
+        <activity android:name=".activity.UserActivity" android:exported="false" />
+        <activity android:name=".activity.KhachThueActivity" android:exported="false" />
+        <activity android:name=".activity.ThemPhongActivity" android:exported="false" />
+        <activity android:name=".activity.QuanLyPhongActivity" android:exported="false" />
+        <activity android:name=".activity.ThemKhachThueActivity" android:exported="false" />
+        <activity android:name=".activity.DuyetHoaDonActivity" android:exported="false" />
+        <activity android:name=".activity.ThemHopDongActivity" android:exported="false" />
+        <activity android:name=".activity.QuanLyHopDongActivity" android:exported="false" />
+        <activity android:name=".activity.ChiTietHoaDonActivity" android:exported="false" />
+        <activity android:name=".activity.AdminInboxActivity" android:exported="false" />
+        <activity android:name=".activity.AdminChatActivity" android:exported="false" />
+        <activity android:name=".activity.ThongKeActivity" android:exported="false" />
+        <activity android:name=".activity.DanhSachSuCoActivity" android:exported="false" />
+
+        <activity android:name=".activity.CaiDatActivity" android:exported="false" />
+        <activity android:name=".activity.DoiMatKhauActivity" android:exported="false" />
+
+    </application>
+
+</manifest>

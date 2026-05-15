@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tv_item_ten_khach"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Tên Khách Hàng"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#111827"/>
+
+            <TextView
+                android:id="@+id/tv_item_trang_thai"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Còn Hợp Đồng"
+                android:textSize="12sp"
+                android:textColor="#059669"
+                android:background="#D1FAE5"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="4dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_item_ten_phong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Phòng: P101"
+            android:textColor="#4B5563"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tv_item_ngay_ky"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ngày bắt đầu: 2024-05-01"
+            android:textColor="#4B5563"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tv_item_tien_coc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tiền cọc: 2,000,000 VNĐ"
+            android:textColor="#EF4444"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
